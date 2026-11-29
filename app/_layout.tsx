@@ -8,9 +8,9 @@ export default function RootLayout() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <QueryClientProvider client={queryClient}>
-        <Stack>
+        <Stack screenOptions={{ headerStyle: { backgroundColor: '#fff' } }}>
           <Stack.Screen name="index" options={{ title: 'Home' }} />
-<Stack.Screen name="events/index" options={{ title: 'Events', gestureEnabled: false }} />
+          <Stack.Screen name="events/index" options={{ title: 'Events', gestureEnabled: false }} />
         </Stack>
       </QueryClientProvider>
     </GestureHandlerRootView>
